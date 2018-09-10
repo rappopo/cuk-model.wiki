@@ -1,9 +1,9 @@
 Table of Contents
 
 - [Install](Install)
-- Database Connection
+- [Database Connection](Database-Connection)
 - [Model Overview](Model-Overview)
   - [Schema](Schema)
-  - Fixture
-  - Hook
+  - [Fixture](Fixture)
+  - [Hook](Hook)
 - [Extending an Existing Model](Extending-an-Existing-Model)
