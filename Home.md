@@ -1,6 +1,6 @@
 Table of Contents
 
-- Install
+- [Install](Install)
 - Database Connection
 - [Model Overview](Model-Overview)
   - Schema
