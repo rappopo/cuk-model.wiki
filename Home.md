@@ -6,4 +6,4 @@ Table of Contents
   - Schema
   - Fixture
   - Hook
-- Extending a Package's Model
+- [Extending an Existing Model](Extending-an-Existing-Model)
