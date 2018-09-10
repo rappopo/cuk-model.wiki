@@ -2,7 +2,7 @@ Table of Contents
 
 - Install
 - Database Connection
-- [Model Overview]('Model-Overview')
+- [Model Overview](Model-Overview)
   - Schema
   - Fixture
   - Hook
