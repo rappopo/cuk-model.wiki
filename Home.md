@@ -7,3 +7,4 @@ Table of Contents
   - [Fixture](Fixture)
   - [Hook](Hook)
 - [Extending an Existing Model](Extending-an-Existing-Model)
+- [Function Helpers](Function-Helpers)
